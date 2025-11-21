@@ -1,0 +1,92 @@
+<div class="admin-summary-dashboard">
+  <h1 class="dashboard-heading">👋 Welcome, Admin</h1>
+
+  <!-- First Row: Daily, Monthly, Yearly Sales -->
+  <section class="summary-cards top-sales-row">
+    <div class="summary-card">
+      <h4>Daily Sales</h4>
+      <span>৳ {{ dailySales | number : "1.0-2" }}</span>
+    </div>
+    <div class="summary-card">
+      <h4>Monthly Sales</h4>
+      <span>৳ {{ monthlySales | number : "1.0-2" }}</span>
+    </div>
+    <div class="summary-card">
+      <h4>Yearly Sales</h4>
+      <span>৳ {{ yearlySales | number : "1.0-2" }}</span>
+    </div>
+  </section>
+
+  <!-- Second Row: Total Products, New Orders, Stock Alerts -->
+  <section class="summary-cards second-row">
+    <div class="summary-card">
+      <h4>Total Products</h4>
+      <span>{{ totalMedicines }}</span>
+    </div>
+    <div class="summary-card">
+      <h4>New Orders</h4>
+      <span>{{ newOrders }}</span>
+    </div>
+    <div class="summary-card">
+      <h4>Stock Alerts</h4>
+      <span>{{ stockAlerts }}</span>
+    </div>
+  </section>
+
+  <!-- Panels Grid -->
+  <div class="dashboard-grid">
+    <div class="dashboard-panel">
+      <h3>⏳ Pending Sellers</h3>
+      <ul>
+        <li>Rafiul Tech</li>
+        <li>Mazhar Electronics</li>
+        <li>Ayesha Fashion</li>
+      </ul>
+      <a href="/admin/pending-sellers" class="view-link">View All</a>
+    </div>
+
+    <div class="dashboard-panel">
+      <h3>🕒 Recent Orders</h3>
+      <ul>
+        <li>Order #1023 — ৳230 — 📦 Delivered</li>
+        <li>Order #1024 — ৳340 — ⏳ Processing</li>
+        <li>Order #1025 — ৳90 — ❌ Cancelled</li>
+      </ul>
+      <a href="/admin/orders" class="view-link">View All</a>
+    </div>
+
+    <div class="dashboard-panel">
+      <h3>⚠️ Low Stock Alerts</h3>
+      <ul>
+        <li>iPhone 13 — 3 left</li>
+        <li>Samsung TV — 5 left</li>
+      </ul>
+      <a href="/admin/product-management" class="view-link">Restock Now</a>
+    </div>
+  </div>
+
+  <!-- Recent Orders Table -->
+  <section class="table-section">
+    <h3>📋 Recent Orders Table</h3>
+    <div class="table-wrapper">
+      <table class="styled-table">
+        <thead>
+          <tr>
+            <th>Order ID</th>
+            <th>Products</th>
+            <th>Quantity</th>
+            <th>Date</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr *ngFor="let order of recentOrders">
+            <td>{{ order.id }}</td>
+            <td>{{ order.medicine }}</td>
+            <td>{{ order.quantity }}</td>
+            <td>{{ order.date | date : "shortDate" }}</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+</div>

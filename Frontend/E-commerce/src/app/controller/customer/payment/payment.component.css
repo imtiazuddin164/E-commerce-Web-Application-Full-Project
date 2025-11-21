@@ -1,0 +1,125 @@
+.payment-container {
+  max-width: 700px;
+  margin: 0 auto;
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  font-family: "Segoe UI", sans-serif;
+}
+
+.payment-container h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.payment-methods {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.method-option {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 15px;
+  background-color: #f9fafb;
+  border: 2px solid #e5e7eb;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: border-color 0.3s, background-color 0.3s;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.method-option input[type="radio"] {
+  cursor: pointer;
+}
+
+.method-option img {
+  width: 36px;
+  height: 36px;
+}
+
+.method-option.active {
+  border-color: #f57224;
+  background-color: #fff7f0;
+}
+
+/* Form Sections */
+.form-section {
+  background-color: #fefefe;
+  border: 1px solid #e5e7eb;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 25px;
+}
+
+.form-section h3 {
+  margin-bottom: 10px;
+  color: #444;
+}
+
+.form-section label {
+  display: block;
+  margin-top: 12px;
+  font-weight: 500;
+}
+
+.form-section input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  margin-top: 5px;
+}
+
+/* Wallet Options */
+/* Button */
+.pay-button {
+  width: 100%;
+  background-color: #f57224;
+  color: #fff;
+  padding: 14px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.pay-button:hover {
+  background-color: #d65e14;
+}
+
+.wallet-options {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.wallet-option {
+  display: flex;
+  align-items: center;
+  padding: 10px 15px;
+  border: 2px solid #e5e7eb;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  background-color: #fff;
+}
+
+.wallet-option.active {
+  border-color: #38bdf8;
+  background-color: #ecfeff;
+}
+
+.wallet-content {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}

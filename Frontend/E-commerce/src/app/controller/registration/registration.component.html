@@ -1,0 +1,98 @@
+<div class="daraz-user-container">
+  <form
+    class="daraz-user-form"
+    #formRegistration="ngForm"
+    (ngSubmit)="registerUser(formRegistration.value)"
+  >
+    <!-- Top icon and heading -->
+    <div class="form-header">
+      <i class="fa fa-user-plus user-icon"></i>
+      <h2>Create Your Account</h2>
+    </div>
+
+    <div class="form-group">
+      <label for="name">Full Name</label>
+      <input
+        type="text"
+        id="name"
+        name="name"
+        placeholder="Enter full name"
+        ngModel
+        required
+      />
+    </div>
+
+    <div class="form-group">
+      <label for="email">Email</label>
+      <input
+        type="email"
+        id="email"
+        name="email"
+        placeholder="Enter email"
+        ngModel
+        required
+      />
+    </div>
+
+    <div class="form-group">
+      <label for="phone">Phone</label>
+      <input
+        type="text"
+        id="phone"
+        name="phone"
+        placeholder="Enter phone number"
+        ngModel
+        required
+      />
+    </div>
+
+    <div class="form-group">
+      <label for="userName">Username</label>
+      <input
+        type="text"
+        id="userName"
+        name="userName"
+        placeholder="Enter username"
+        ngModel
+        required
+      />
+    </div>
+
+    <div class="form-group">
+      <label for="password">Password</label>
+      <input
+        type="password"
+        id="password"
+        name="password"
+        placeholder="Enter password"
+        ngModel
+        required
+      />
+    </div>
+
+    <div class="form-group">
+      <label for="confirmPassword">Confirm Password</label>
+      <input
+        type="password"
+        name="confirmPassword"
+        placeholder="Re-enter password"
+        ngModel
+        required
+      />
+    </div>
+
+    <button type="submit" [disabled]="formRegistration.invalid">
+      Register
+    </button>
+
+    <p class="login-link">
+      Already have an account?
+      <a routerLink="/login">Login here</a>
+    </p>
+  </form>
+</div>
+
+<link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+/>

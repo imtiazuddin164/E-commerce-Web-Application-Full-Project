@@ -1,0 +1,193 @@
+.admin-summary-dashboard {
+  max-width: 1200px;
+  margin: 20px auto;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+  padding: 0 15px;
+}
+
+.dashboard-heading {
+  font-size: 28px;
+  margin-bottom: 25px;
+  font-weight: 700;
+  color: #004d40;
+}
+
+.summary-cards {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.top-sales-row > .summary-card {
+  flex: 1 1 30%;
+  background: #008080;
+  color: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 128, 128, 0.3);
+  text-align: center;
+  transition: background 0.3s ease;
+}
+.top-sales-row > .summary-card:hover {
+  background: #006666;
+}
+
+.second-row > .summary-card {
+  flex: 1 1 30%;
+  background: #f0f0f0;
+  color: #004d40;
+  padding: 18px 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 77, 64, 0.15);
+  text-align: center;
+  font-weight: 600;
+  font-size: 18px;
+  min-height: 110px;
+}
+
+/* Summary Card Headings */
+.summary-card h4 {
+  margin-bottom: 12px;
+  font-weight: 700;
+  font-size: 18px;
+  letter-spacing: 0.5px;
+}
+
+/* Summary Card Numbers */
+.summary-card span {
+  font-size: 26px;
+  font-weight: 900;
+  letter-spacing: 1px;
+  color: inherit;
+}
+
+/* Dashboard Grid for panels */
+.dashboard-grid {
+  display: flex;
+  gap: 25px;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+}
+
+/* Individual panels */
+.dashboard-panel {
+  flex: 1 1 30%;
+  background: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 4px 8px rgb(0 0 0 / 0.05);
+  color: #222;
+  display: flex;
+  flex-direction: column;
+}
+
+.dashboard-panel h3 {
+  margin-bottom: 15px;
+  color: #004d40;
+  font-weight: 700;
+  font-size: 20px;
+}
+
+.dashboard-panel ul {
+  list-style-type: none;
+  padding-left: 0;
+  flex-grow: 1;
+  margin-bottom: 20px;
+  color: #555;
+}
+
+.dashboard-panel ul li {
+  margin-bottom: 8px;
+  line-height: 1.3;
+}
+
+/* Panel links */
+.view-link {
+  text-decoration: none;
+  color: #008080;
+  font-weight: 600;
+  align-self: flex-start;
+  transition: color 0.3s ease;
+}
+.view-link:hover {
+  color: #004d40;
+  text-decoration: underline;
+}
+
+/* Recent Orders Table Section */
+.table-section {
+  margin-bottom: 60px;
+}
+
+.table-section h3 {
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: #004d40;
+}
+
+/* Wrapper for responsive table */
+.table-wrapper {
+  overflow-x: auto;
+}
+
+.styled-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 16px;
+  min-width: 600px;
+  box-shadow: 0 0 15px rgba(0, 128, 128, 0.1);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.styled-table thead tr {
+  background-color: #008080;
+  color: #ffffff;
+  text-align: left;
+  font-weight: 700;
+  font-size: 16px;
+}
+
+.styled-table th,
+.styled-table td {
+  padding: 12px 18px;
+  border-bottom: 1px solid #ddd;
+}
+
+.styled-table tbody tr {
+  background-color: #f9f9f9;
+  transition: background-color 0.3s ease;
+}
+
+.styled-table tbody tr:hover {
+  background-color: #e0f2f1;
+  cursor: pointer;
+}
+
+/* Responsive adjustments */
+@media (max-width: 900px) {
+  .summary-cards {
+    flex-direction: column;
+  }
+
+  .top-sales-row > .summary-card,
+  .second-row > .summary-card {
+    flex: 1 1 100%;
+  }
+
+  .dashboard-grid {
+    flex-direction: column;
+  }
+
+  .dashboard-panel {
+    flex: 1 1 100%;
+  }
+
+  .styled-table {
+    min-width: 100%;
+  }
+}
